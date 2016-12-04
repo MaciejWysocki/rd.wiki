@@ -1,3 +1,8 @@
-Tu jest demko kodu: [TUTAJ](http://www.strony.toya.net.pl/~maczo/rd/)
+Demo: [http://www.strony.toya.net.pl/~maczo/rd](http://www.strony.toya.net.pl/~maczo/rd/)
 
-[![](http://www.strony.toya.net.pl/~maczo/rd/diagram.png)](http://www.strony.toya.net.pl/~maczo/rd/diagram.png)
+Version 0.2 decisions
+* Game has to be dynamic!
+* Browser is a target client
+* Start with new random player every page load
+* User HTTP/2
+* Write backend in node.js
